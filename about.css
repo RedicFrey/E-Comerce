@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    transition: 0.4s;
+}
+body {
+    display: grid;
+    height: 100vh;
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "header header"
+        "space1 space2"
+        "footer footer";
+    background-color: #c22d2d;
+    color: white;
+}
+
+footer {
+    grid-area: footer;
+}
+
+header {
+    grid-area: header;
+}
+
+.space1 {
+    grid-area: space1;
+}
+
+.space2 {
+    grid-area: space2;
+}
+
+/* LEFT */
+.div_left {
+    background: #c22d2d;
+}
+.container_logo_abt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+.logo_abt {
+    width: 50%;
+    height: auto;
+    max-width: 300px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+.div_text_abt {
+    text-align: center;  
+    color: white;
+}
+.div_text_abt h2 {
+    font-size: 2em;
+    padding-bottom: 1%;
+}
+.div_text_abt p {
+    font-size: 1.3em;
+    line-height: 1.5;
+}
+
+/* LEFT END */
+
+/* RIGHT */
+.div_right {
+    background: #c22d2d;
+}
+.div_right h2 {
+    margin-top: 4%;
+    text-align: center;
+}
+.div_right p {
+    letter-spacing: 1px;    
+    font-size: 1.2em;
+    padding: 0 10%;
+    text-align: center;
+    line-height: 1.6;
+}
+
+
+@media (max-width: 500px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        grid-template-areas: none;
+        grid-template-columns: none;
+        grid-template-rows: none;
+    }
+    
+    .div_left,
+    .div_right {
+        width: 100%;
+        padding: 1rem;
+    }
+    
+    .container_logo_abt {
+        padding: 1rem;
+    }
+    
+    .logo_abt {
+        width: 80%;
+        max-width: 200px;
+        height: auto;
+    }
+    
+    .div_text_abt {
+        padding: 0 0.5rem;
+    }
+    
+    .div_text_abt h2 {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .div_text_abt p {
+        font-size: 1rem;
+        line-height: 1.4;
+        margin-bottom: 0.5rem;
+    }
+    
+    .div_right {
+        padding: 1rem 0.5rem;
+    }
+    
+    .div_right h2 {
+        font-size: 1.5rem;
+        margin-top: 1rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .div_right p {
+        font-size: 1rem;
+        padding: 0 0.5rem;
+        letter-spacing: 0.5px;
+        margin-bottom: 0.5rem;
+    }
+    
+    .space1,
+    .space2 {
+        width: 100%;
+    }
+}
